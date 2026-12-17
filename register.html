@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Цель обучения - Duolingo</title>
+    <meta
+      name="description"
+      content="Учиться на Duolingo может каждый! Поставьте себе цель и узнайте, как быстро сможете освоить новый язык."
+    />
+    <link rel="icon" href="assets/img/favicon.ico" />
+    <link
+      rel="preload"
+      href="assets/fonts/duolingo-sans.woff2"
+      as="font"
+      type="font/woff2"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/register.css" />
+  </head>
+
+  <body class="page">
+    <header class="header">
+      <div class="header__bar">
+        <nav class="header__nav">
+          <a class="header__logo-link" href="index.html">
+            <img
+              class="header__logo"
+              src="assets/img/logo.svg"
+              alt="Duolingo"
+              width="179"
+              height="42"
+            />
+          </a>
+
+          <div class="header__actions">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="lang-switcher-menu"
+              >
+                <span class="lang-switcher__label">Язык сайта: русский</span>
+                <img
+                  class="lang-switcher__icon"
+                  src="assets/img/icon-chevron-down.svg"
+                  alt=""
+                  width="14"
+                  height="14"
+                />
+              </button>
+              <ul
+                class="lang-switcher__menu"
+                id="lang-switcher-menu"
+                hidden
+              ></ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="course-picker">
+      <h1 class="course-picker__title">Я хочу изучать...</h1>
+
+      <ul class="course-picker__list">
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=english">
+            <img
+              class="course-card__flag"
+              src="assets/flags/english.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">английский</h2>
+            <p class="course-card__learners">19,2 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=chess">
+            <img
+              class="course-card__flag"
+              src="assets/flags/chess.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">шахматы</h2>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=german">
+            <img
+              class="course-card__flag"
+              src="assets/flags/german.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">немецкий</h2>
+            <p class="course-card__learners">3,16 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=french">
+            <img
+              class="course-card__flag"
+              src="assets/flags/french.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">французский</h2>
+            <p class="course-card__learners">2,12 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=chinese">
+            <img
+              class="course-card__flag"
+              src="assets/flags/chinese.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">китайский (упрощённый)</h2>
+            <p class="course-card__learners">1,9 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=spanish">
+            <img
+              class="course-card__flag"
+              src="assets/flags/spanish.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">испанский</h2>
+            <p class="course-card__learners">1,87 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=korean">
+            <img
+              class="course-card__flag"
+              src="assets/flags/korean.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">корейский</h2>
+            <p class="course-card__learners">1,36 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=japanese">
+            <img
+              class="course-card__flag"
+              src="assets/flags/japanese.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">японский</h2>
+            <p class="course-card__learners">1,22 млн учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=italian">
+            <img
+              class="course-card__flag"
+              src="assets/flags/italian.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">итальянский</h2>
+            <p class="course-card__learners">959 тыс. учащихся</p>
+          </a>
+        </li>
+        <li class="course-picker__item">
+          <a class="course-card" href="welcome.html?course=portuguese">
+            <img
+              class="course-card__flag"
+              src="assets/flags/portuguese.svg"
+              alt=""
+              width="88"
+              height="68"
+            />
+            <h2 class="course-card__title">португальский</h2>
+            <p class="course-card__learners">373 тыс. учащихся</p>
+          </a>
+        </li>
+      </ul>
+    </main>
+    <script src="js/common.js"></script>
+  </body>
+</html>

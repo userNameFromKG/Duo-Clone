@@ -1,0 +1,1076 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Duolingo - самый популярный образовательный ресурс в мире</title>
+    <meta
+      name="description"
+      content="Бесплатные, нескучные и эффективные курсы по языкам (и не только!). Проходите короткие уроки, которые построены на основе научных исследований."
+    />
+    <link rel="icon" href="assets/img/favicon.ico" />
+    <link
+      rel="preload"
+      href="assets/fonts/duolingo-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="assets/fonts/feather-bold.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+
+  <body class="page">
+    <header class="header">
+      <div class="header__bar">
+        <nav class="header__nav">
+          <a class="header__logo-link" href="https://www.duolingo.com/">
+            <img
+              class="header__logo"
+              src="assets/img/logo.svg"
+              alt="Duolingo"
+              width="179"
+              height="42"
+            />
+          </a>
+
+          <div class="header__actions">
+            <div class="lang-switcher header__lang-switcher">
+              <button
+                class="lang-switcher__toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="lang-switcher-menu"
+              >
+                <span class="lang-switcher__label">Язык сайта: русский</span>
+                <img
+                  class="lang-switcher__icon"
+                  src="assets/img/icon-chevron-down.svg"
+                  alt=""
+                  width="14"
+                  height="14"
+                />
+              </button>
+              <ul
+                class="lang-switcher__menu"
+                id="lang-switcher-menu"
+                hidden
+              ></ul>
+            </div>
+
+            <a
+              class="button button--filled button--green button--small header__cta"
+              href="register.html"
+            >
+              Начать
+            </a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <div class="hero__media">
+          <img
+            class="hero__image"
+            src="assets/img/hero-duo.svg"
+            alt=""
+            width="424"
+            height="424"
+          />
+        </div>
+
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Самый нескучный способ изучать языки, шахматы и другие предметы!
+          </h1>
+
+          <div class="hero__actions">
+            <a
+              class="button button--filled button--green hero__button"
+              href="register.html"
+            >
+              Начать
+            </a>
+            <a
+              class="button button--outlined button--white-blue hero__button"
+              href="https://www.duolingo.com/log-in"
+            >
+              У меня уже есть аккаунт
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="courses">
+        <nav class="carousel courses__carousel" aria-label="Курсы">
+          <button
+            class="carousel__arrow carousel__arrow--prev"
+            type="button"
+            aria-label="Назад"
+          >
+            <svg
+              class="carousel__arrow-icon"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M10 2L4 8L10 14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+
+          <div class="carousel__viewport">
+            <ul class="carousel__track">
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/en/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/english.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">английский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a class="carousel__link" href="https://www.duolingo.com/chess">
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/chess.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">шахматы</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/es/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/spanish.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">испанский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/fr/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/french.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">французский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/de/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/german.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">немецкий</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/it/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/italian.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">итальянский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/pt/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/portuguese.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">португальский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/ja/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/japanese.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">японский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/ko/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/korean.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">корейский</span>
+                </a>
+              </li>
+              <li class="carousel__item">
+                <a
+                  class="carousel__link"
+                  href="https://www.duolingo.com/course/zh/ru/"
+                >
+                  <img
+                    class="carousel__flag"
+                    src="assets/flags/chinese.svg"
+                    alt=""
+                    width="36"
+                    height="28"
+                  />
+                  <span class="carousel__title">китайский (упрощённый)</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <button
+            class="carousel__arrow carousel__arrow--next"
+            type="button"
+            aria-label="Вперёд"
+          >
+            <svg
+              class="carousel__arrow-icon"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 2L12 8L6 14"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="tinted-area">
+        <div class="tinted-area__background" aria-hidden="true"></div>
+
+        <div class="features">
+          <section class="feature">
+            <div class="feature__text">
+              <h2 class="feature__title">Бесплатно. Весело. Эффективно.</h2>
+              <p class="feature__description">
+                Учиться с Duolingo весело и интересно. Зарабатывайте очки за
+                правильные ответы, открывайте новые материалы и развивайте
+                навыки разговорной речи. Наши короткие уроки действительно
+                работают, и
+                <a
+                  class="feature__link"
+                  href="https://www.duolingo.com/efficacy"
+                  >мы можем это доказать</a
+                >.
+              </p>
+            </div>
+            <div class="feature__media">
+              <img
+                class="feature__image"
+                src="assets/img/feature-free.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </section>
+
+          <section class="feature feature--reverse">
+            <div class="feature__text">
+              <h2 class="feature__title">Научный подход</h2>
+              <p class="feature__description">
+                Уникальный метод обучения и увлекательные материалы:
+                исследования показывают, что наши курсы эффективно развивают
+                навыки чтения, письма, понимания на слух и устной речи!
+              </p>
+            </div>
+            <div class="feature__media">
+              <img
+                class="feature__image"
+                src="assets/img/feature-science.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </section>
+
+          <section class="feature">
+            <div class="feature__text">
+              <h2 class="feature__title">Стимул к учёбе</h2>
+              <p class="feature__description">
+                Игровой подход с забавными заданиями и напоминаниями от нашего
+                талисмана — совёнка Duo помогает быстро превратить ежедневные
+                занятия в привычку.
+              </p>
+            </div>
+            <div class="feature__media">
+              <img
+                class="feature__image"
+                src="assets/img/feature-motivation.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </section>
+
+          <section class="feature feature--reverse">
+            <div class="feature__text">
+              <h2 class="feature__title">Индивидуальное обучение</h2>
+              <p class="feature__description">
+                Наши уроки объединяют в себе умные алгоритмы искусственного
+                интеллекта и новейшие достижения лингвистики. Сложность и темп
+                обучения подбираются для каждого пользователя индивидуально!
+              </p>
+            </div>
+            <div class="feature__media">
+              <img
+                class="feature__image"
+                src="assets/img/feature-personal.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </section>
+        </div>
+
+        <section class="anywhere">
+          <div class="anywhere__inner">
+            <div class="anywhere__content">
+              <h2 class="anywhere__title">
+                Учитесь в любое время и в любом месте
+              </h2>
+
+              <div class="anywhere__stores">
+                <a
+                  class="button button--outlined button--white-dark button--store"
+                  href="https://apps.apple.com/ru/app/duolingo/id570060128"
+                >
+                  <svg
+                    class="button__icon"
+                    viewBox="0 0 37 37"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="currentColor"
+                      d="M26.9039 19.1188C26.9363 16.611 28.2528 14.2945 30.3922 12.981C29.0364 11.0473 26.8469 9.86522 24.4843 9.7914C21.9986 9.53084 19.5888 11.2768 18.3221 11.2768C17.0309 11.2768 15.0807 9.81727 12.9806 9.86042C10.2174 9.94957 7.7038 11.4804 6.35946 13.8929C3.49663 18.8428 5.63205 26.1174 8.3744 30.1184C9.74645 32.0776 11.35 34.2661 13.4482 34.1885C15.5014 34.1035 16.2682 32.881 18.7466 32.881C21.202 32.881 21.9215 34.1885 24.0623 34.1392C26.2655 34.1035 27.6536 32.1713 28.9775 30.1935C29.9633 28.7975 30.7219 27.2546 31.2252 25.622C28.6084 24.5167 26.907 21.9562 26.9039 19.1188V19.1188Z"
+                    />
+                    <path
+                      fill="currentColor"
+                      d="M22.8604 7.16005C24.0617 5.71991 24.6535 3.86887 24.5102 2C22.6749 2.1925 20.9796 3.06846 19.7621 4.45334C18.5599 5.81971 17.9508 7.60728 18.0691 9.42235C19.929 9.44147 21.6949 8.60765 22.8604 7.16005V7.16005Z"
+                    />
+                  </svg>
+                  <span class="button__text">
+                    <span class="button__subtext">Скачать в</span>
+                    App Store
+                  </span>
+                </a>
+
+                <a
+                  class="button button--outlined button--white-dark button--store"
+                  href="https://play.google.com/store/apps/details?id=com.duolingo&amp;hl=ru"
+                >
+                  <svg
+                    class="button__icon"
+                    viewBox="0 0 37 37"
+                    fill="none"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="currentColor"
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M3.80942 4.3203C3.80942 4.09554 3.82731 3.88521 3.86151 3.69016L17.8617 18.4703L3.83906 33.2741C3.81952 33.1218 3.80942 32.961 3.80942 32.792V4.3203ZM5.35237 35.0876C5.86758 35.1708 6.47838 35.0454 7.13188 34.6805L24.1811 25.1417L19.4773 20.1758L5.35237 35.0876ZM21.0928 18.4703L26.2937 23.9609L32.63 20.4164C34.4567 19.393 34.4567 17.7194 32.63 16.6985L26.1861 13.0933L21.0928 18.4703ZM24.0742 11.9117L7.13188 2.43299C6.60625 2.13818 6.10808 1.99915 5.66613 1.99915C5.60892 1.99915 5.55264 2.00146 5.49734 2.00606L19.4773 16.7648L24.0742 11.9117Z"
+                    />
+                  </svg>
+                  <span class="button__text">
+                    <span class="button__subtext">Доступно в</span>
+                    Google Play
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="anywhere__scene" aria-hidden="true">
+              <img
+                class="anywhere__layer"
+                src="assets/img/anywhere-layer-1.svg"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="anywhere__layer"
+                src="assets/img/anywhere-layer-2.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="promo">
+        <div class="promo__inner">
+          <div class="promo__media">
+            <img
+              class="promo__image"
+              src="assets/img/super-duo.svg"
+              alt=""
+              loading="lazy"
+            />
+          </div>
+          <div class="promo__content">
+            <img
+              class="promo__logo"
+              src="assets/img/super-logo.svg"
+              alt="Super Duolingo"
+              width="605"
+              height="91"
+              loading="lazy"
+            />
+            <a
+              class="button button--filled button--white-on-dark promo__button"
+              href="https://www.duolingo.com/super"
+            >
+              1 неделя бесплатно
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="features">
+        <section class="feature">
+          <div class="feature__text">
+            <h2 class="feature__title">duolingo english test</h2>
+            <p class="feature__description">
+              Представляем удобный, быстрый и недорогой тест на знание
+              английского, основанный на новейших исследованиях в областях
+              искусственного интеллекта и оценки владения языком. Теперь каждый
+              может пройти надёжный тест в комфортной обстановке и в удобное
+              время.
+            </p>
+            <a
+              class="button button--outlined button--white-blue feature__button"
+              href="https://englishtest.duolingo.com/ru"
+            >
+              Получить сертификат
+            </a>
+          </div>
+          <div class="feature__media">
+            <img
+              class="feature__image"
+              src="assets/img/english-test.svg"
+              alt=""
+              loading="lazy"
+            />
+          </div>
+        </section>
+      </div>
+
+      <section class="cta">
+        <div class="cta__filler"></div>
+        <div class="cta__inner">
+          <div class="cta__content">
+            <h2 class="cta__title">Изучайте языки с Duolingo</h2>
+            <a
+              class="button button--filled button--green cta__button"
+              href="register.html"
+            >
+              Начать
+            </a>
+          </div>
+          <div class="cta__scene" aria-hidden="true">
+            <div class="cta__art">
+              <img
+                class="cta__art-layer"
+                src="assets/img/cta-background.svg"
+                alt=""
+                loading="lazy"
+              />
+              <img
+                class="cta__art-layer"
+                src="assets/img/cta-duo.svg"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+            <div class="cta__ground"></div>
+          </div>
+        </div>
+        <div class="cta__filler"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__columns">
+        <div class="footer__column">
+          <div class="footer__group">
+            <h3 class="footer__heading">О нас</h3>
+            <ul class="footer__list">
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/courses"
+                  >Курсы</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://about.duolingo.com/"
+                  >Миссия</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://about.duolingo.com/"
+                  >Методология</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/efficacy"
+                  >Эффективность</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://duolingo.com/handbook"
+                  >Ценности Duolingo</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://research.duolingo.com/"
+                  >Исследования</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://careers.duolingo.com/#careers"
+                  >Вакансии</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://store.duolingo.com/"
+                  >Магазин</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://press.duolingo.com/"
+                  >СМИ</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://investors.duolingo.com/"
+                  >Инвесторы</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://about.duolingo.com/#contact"
+                  >Связь с нами</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <div class="footer__group">
+            <h3 class="footer__heading">Продукты</h3>
+            <ul class="footer__list">
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/"
+                  >Duolingo</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://schools.duolingo.com/"
+                  >Duolingo for Schools</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://englishtest.duolingo.com/ru"
+                  >Duolingo English Test</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://podcast.duolingo.com/"
+                  >Подкаст</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/business"
+                  >Duolingo for Business</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/super"
+                  >Super Duolingo</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/gift"
+                  >Super Duolingo в подарок</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://blog.duolingo.com/duolingo-max/"
+                  >Duolingo Max</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <div class="footer__group">
+            <h3 class="footer__heading">Приложение</h3>
+            <ul class="footer__list">
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://play.google.com/store/apps/details?id=com.duolingo&amp;hl=ru"
+                  >Duolingo для Android</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://apps.apple.com/ru/app/duolingo/id570060128"
+                  >Duolingo для iOS</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <div class="footer__group">
+            <h3 class="footer__heading">Помощь и поддержка</h3>
+            <ul class="footer__list">
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/help"
+                  >Справочный центр</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://duolingoschools.zendesk.com/hc/en-us"
+                  >Duolingo for Schools</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://englishtest.duolingo.com/faq"
+                  >Duolingo English Test</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://status.duolingo.com/"
+                  >Статус</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__column">
+          <div class="footer__group">
+            <h3 class="footer__heading">Условия предоставления услуг</h3>
+            <ul class="footer__list">
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.duolingo.com/guidelines"
+                  >Правила сообщества</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/terms"
+                  >Условия</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.duolingo.com/privacy"
+                  >Конфиденциальность</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="footer__group">
+            <h3 class="footer__heading">Мы в соцсетях</h3>
+            <ul class="footer__list">
+              <li>
+                <a class="footer__link" href="https://blog.duolingo.com/"
+                  >Блог</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.instagram.com/duolingo"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://www.tiktok.com/@duolingo"
+                  >TikTok</a
+                >
+              </li>
+              <li>
+                <a class="footer__link" href="https://twitter.com/duolingo"
+                  >Twitter</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.youtube.com/user/duolingo"
+                  >YouTube</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.linkedin.com/company/duolingo"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer__divider" />
+
+      <div class="footer__languages">
+        <p class="footer__languages-label">Язык сайта:</p>
+        <ul class="footer__languages-list">
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ar.duolingo.com/"
+              lang="ar"
+              >العربية</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://bn.duolingo.com/"
+              lang="bn"
+              >বাংলা</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://cs.duolingo.com/"
+              lang="cs"
+              >Čeština</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://de.duolingo.com/"
+              lang="de"
+              >Deutsch</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://el.duolingo.com/"
+              lang="el"
+              >Ελληνικά</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://en.duolingo.com/"
+              lang="en"
+              >English</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://es.duolingo.com/"
+              lang="es"
+              >Español</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://fr.duolingo.com/"
+              lang="fr"
+              >Français</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://hi.duolingo.com/"
+              lang="hi"
+              >हिंदी</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://hu.duolingo.com/"
+              lang="hu"
+              >Magyar</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://id.duolingo.com/"
+              lang="id"
+              >Bahasa Indonesia</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://it.duolingo.com/"
+              lang="it"
+              >Italiano</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ja.duolingo.com/"
+              lang="ja"
+              >日本語</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://kn.duolingo.com/"
+              lang="kn"
+              >ಕನ್ನಡ</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ko.duolingo.com/"
+              lang="ko"
+              >한국어</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://mr.duolingo.com/"
+              lang="mr"
+              >मराठी</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://nl-nl.duolingo.com/"
+              lang="nl"
+              >Nederlands</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://pa.duolingo.com/"
+              lang="pa"
+              >ਪੰਜਾਬੀ</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://pl.duolingo.com/"
+              lang="pl"
+              >Polski</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://pt.duolingo.com/"
+              lang="pt"
+              >Português</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ro.duolingo.com/"
+              lang="ro"
+              >Română</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link footer__languages-link--current"
+              href="https://ru.duolingo.com/"
+              lang="ru"
+              aria-current="true"
+              >Русский</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://sv.duolingo.com/"
+              lang="sv"
+              >Svenska</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ta.duolingo.com/"
+              lang="ta"
+              >தமிழ்</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://te.duolingo.com/"
+              lang="te"
+              >తెలుగు</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://th.duolingo.com/"
+              lang="th"
+              >ภาษาไทย</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://tl.duolingo.com/"
+              lang="tl"
+              >Tagalog</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://tr.duolingo.com/"
+              lang="tr"
+              >Türkçe</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://uk.duolingo.com/"
+              lang="uk"
+              >Українською</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://ur.duolingo.com/"
+              lang="ur"
+              >اُردُو</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://vi.duolingo.com/"
+              lang="vi"
+              >Tiếng Việt</a
+            >
+          </li>
+          <li class="footer__languages-item">
+            <a
+              class="footer__languages-link"
+              href="https://www.duolingo.cn/"
+              lang="zh"
+              >中文</a
+            >
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Начало обучения - Duolingo</title>
+    <meta
+      name="description"
+      content="Наш бесплатный, нескучный и эффективный курс поможет с изучением языка. Вас ждут короткие уроки, которые построены на основе проверенных научных методик и подстроены именно под вас."
+    />
+    <link rel="icon" href="assets/img/favicon.ico" />
+    <link
+      rel="preload"
+      href="assets/fonts/duolingo-sans.woff2"
+      as="font"
+      type="font/woff2"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/welcome.css" />
+  </head>
+
+  <body class="page">
+    <div class="onboarding">
+      <header class="onboarding__header">
+        <a class="onboarding__back" href="register.html" aria-label="Назад">
+          <svg
+            class="onboarding__back-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M15 4L7 12L15 20"
+              stroke="currentColor"
+              stroke-width="3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+
+        <div
+          class="progress-bar onboarding__progress"
+          role="progressbar"
+          aria-label="Прогресс"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="10"
+        >
+          <div class="progress-bar__fill" style="width: 10%"></div>
+        </div>
+      </header>
+
+      <main class="onboarding__main">
+        <div class="onboarding__scene">
+          <div class="speech-bubble onboarding__bubble">
+            <p
+              class="speech-bubble__text speech-bubble__text--placeholder"
+              aria-hidden="true"
+            >
+              Привет! Я Duo!
+            </p>
+            <p
+              class="speech-bubble__text speech-bubble__text--typed"
+              aria-live="polite"
+            >
+              Привет! Я Duo!
+            </p>
+          </div>
+
+          <img
+            class="onboarding__duo"
+            src="assets/img/welcome-duo.svg"
+            alt="Совёнок Duo"
+            width="396"
+            height="400"
+          />
+        </div>
+      </main>
+
+      <footer class="onboarding__footer">
+        <button
+          class="button button--filled button--green onboarding__next"
+          type="button"
+          data-next-url="index.html"
+        >
+          Далее
+        </button>
+      </footer>
+    </div>
+    <script src="js/welcome.js"></script>
+  </body>
+</html>
